@@ -1,8 +1,10 @@
-﻿# Numbrimäng
+# Numbrimäng
 
-Terminalis mängitava numbrimängu kaks versiooni. Mõlema käivitamiseks on vaja [Buni](https://bun.sh/).
+Terminalis mängitav JavaScripti numbrimäng. Käivitamiseks on vaja [Buni](https://bun.sh/).
 
-| Versioon | Käivitamine |
-| --- | --- |
-| [JavaScript](numbrimang-js/README.md) | Ava kaust `numbrimang-js` ja käivita `bun start`. |
-| [TypeScript](numbrimang/README.md) | Ava kaust `numbrimang` ja käivita `bun start`. |
+```sh
+cd numbrimang-js
+bun start
+```
+
+[Mängu juhend](numbrimang-js/README.md)
