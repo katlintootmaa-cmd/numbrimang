@@ -28,4 +28,4 @@ Guess the Number is a TypeScript terminal game that runs with Bun. The computer 
 - Keep the guess limits, default maximum, leaderboard size, and display width as named constants.
 - Let the game update `leaderboard.json` during play. Edit it by hand only when requested. After testing, review the diff for accidental sample data changes.
 
-In bug reports for this game, include the Bun version and operating system.
+Follow the repository-wide GitHub workflow in [AGENTS.md](../AGENTS.md). In bug reports for this game, include the Bun version and operating system.
