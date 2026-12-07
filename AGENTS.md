@@ -6,8 +6,8 @@ Need reeglid kehtivad kõigile selle hoidla agentidele. Alamkausta `AGENTS.md` v
 
 - Enne töö alustamist otsi GitHubist avatud ja suletud issue’sid. Otsi funktsiooni, sümptomi ja täpse veateate järgi. Kasuta sobivat olemasolevat issue’t. Kui sama viga on tagasi, viita varasemale issue’le ja kirjelda, millal see uuesti ilmnes.
 - Kui sobivat issue’t pole, loo uus. Selgita vajadust ja lisa kontrollitavate vastuvõtukriteeriumide loend. Sõnasta iga kriteerium jälgitava tulemusena.
-- Kirjuta pealkiri Connextra vormis `<Rollina> soovin <muudatust>, et <kasu>`. Näiteks „Mängijana soovin valida maksimumarvu, et muuta mängu raskust“.
-- Kasuta sama pealkirjavormi veateate puhul ja lisa silt `bug`. Kirjelda kordamise samme, oodatud ja tegelikku käitumist, täpset veateksti ning keskkonda koos asjakohaste versioonidega. Lisa vastuvõtukriteerium, mis näitab kordamise sammudega, et viga on parandatud.
+- Sõnasta pealkiri lühidalt ja konkreetselt muudatuse järgi, näiteks „Maksimumarvu valiku lisamine“. Kirjelda töö lõpetamisel lühidalt tehtud muudatust ja selle kontrolli. Väldi rollipõhist kasutajaloo vormi, näiteks „Õppijana soovin …“.
+- Sõnasta veateate pealkiri vea või paranduse järgi, näiteks „Tühja sisendi käsitlemine arvuna“, ja lisa silt `bug`. Kirjelda kordamise samme, oodatud ja tegelikku käitumist, täpset veateksti ning keskkonda koos asjakohaste versioonidega. Lisa vastuvõtukriteerium, mis näitab kordamise sammudega, et viga on parandatud.
 
 ## Harud ja avaldamine
 
